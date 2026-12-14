@@ -1,0 +1,40 @@
+{
+  "clients": [
+    "quiche",
+    "xquic",
+    "tquic",
+    "quic-go",
+    "ngtcp2"
+  ],
+  "families": [
+    "mixed",
+    "allocation_only"
+  ],
+  "metrics": [
+    "FPR",
+    "Allocation_TPR"
+  ],
+  "groups": 1000,
+  "block_lengths": [
+    1,
+    10,
+    25,
+    50
+  ],
+  "draws": 10000,
+  "seed": 2026121301,
+  "interval": "pointwise percentile 95%; fixed models plus crossed-model sensitivity",
+  "input_hashes": {
+    "analysis/confirmatory-tests.csv": "72c171cef7da4be24b46c544e8af82c60767f0c228a555749a560ad97a59d9c1",
+    "analysis/metrics-summary.csv": "cb41f603bee7ec5cb74ab3a523f061a0302f01d5869032b1eace2a28a7ea85e5",
+    "analysis/test-feature-manifest.json": "d64a830e5da4ed90704d4a039e278ad490fc13635b203b6935ac39436e144084",
+    "analysis/test-score-manifest.json": "4e28a0213eed4c0b52c3f55bf0345096813e573a4e283560ce93f9a4d0f35650",
+    "analysis/test-scores.npz": "524ab58de6b4ab5dc6acb3a74620e2b4bcde3dd1ce4b39f4068a95f08000aac1",
+    "confirmatory-freeze.json": "f10a81c0e61c1ad57923fe353c67a16334e4be46711b0f86f8c5be1a407fba93",
+    "model-bindings.json": "3ae9bec3532db568a92a0a7c7e8085bcddacfb6337965827682909ee561eaecb",
+    "protocol.json": "02bc191efce52c1fa6d5ec10b789f402b6f927627531ddcc5c9d15b46a596650",
+    "test-cohort.json": "a8b00a257c7197fec4abda29848a7656c58959777877452ed906a47c0a1edd84",
+    "test-state.json": "a47900f3e353a60049299606a481ac8921fb3ff0a7b2a0f1b616abd2f0226b51"
+  },
+  "source_code_sha256": "ab30c7a917a67092daba17a9f37e4b5021fcf0a34ecdbdf29c2767127acd908b"
+}

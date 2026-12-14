@@ -1,0 +1,35 @@
+{
+  "primary": {
+    "alpha": 0.05,
+    "correction": "Holm over exactly eight FPR tests",
+    "endpoints": [
+      "mixed/quiche/FPR",
+      "mixed/xquic/FPR",
+      "mixed/tquic/FPR",
+      "mixed/quic-go/FPR",
+      "mixed/ngtcp2/FPR",
+      "allocation_only/quiche/FPR",
+      "allocation_only/xquic/FPR",
+      "allocation_only/quic-go/FPR"
+    ],
+    "expected_directions": {
+      "allocation_only/quic-go/FPR": 1,
+      "allocation_only/quiche/FPR": 1,
+      "allocation_only/xquic/FPR": 1,
+      "mixed/ngtcp2/FPR": -1,
+      "mixed/quic-go/FPR": 1,
+      "mixed/quiche/FPR": -1,
+      "mixed/tquic/FPR": -1,
+      "mixed/xquic/FPR": -1
+    },
+    "gammas": [
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "test": "two-sided equal-mixture bounded-mean e-value; p=min(1,1/e)"
+  }
+}
