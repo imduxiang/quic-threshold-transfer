@@ -1,0 +1,2 @@
+{"feature_status": "PASS", "sessions": 10, "fields": 94, "loopback_udp_packets": 71417}
+{"model_status": "PASS", "models": 300, "test_scores": 3000000, "calibration_scores": 300000, "test_decisions": 0, "calibration_decisions": 0, "probability_bitwise": 0, "max_abs": 0.0}
